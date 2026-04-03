@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+models/engagement_model.pkl
